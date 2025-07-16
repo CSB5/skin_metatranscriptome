@@ -303,6 +303,7 @@ mgx_corr_contam_heatmap <- plot_ggheatmap(MGX_corr_edge_for_heatmap[["corr_mat"]
 
 ggsave(plot=mgx_corr_contam_heatmap, filename = "../plots/mgx_corr_contam_heatmap.pdf", width=40, height=40)
 
+#Supplementary table 12 is the source data for Fig S1B for the published manuscript
 
 mgx_corr_contam_heatmap
 
@@ -611,6 +612,10 @@ mtx_minimizer_microbe_ratio_plot <- make_minimizer_microbe_ratio_plot(df=deplete
 
 ggsave(filename="../plots/mtx_minimizer_microbe_ratio_plot.pdf", plot=mtx_minimizer_microbe_ratio_plot,
        height=5, width=8)
+
+
+write_tsv(mtx_minimizer_microbe_ratio_plot$data,
+          file="../data/source_data/Chia_SourceData_FigS1C.txt")
 
 mtx_minimizer_microbe_ratio_plot
 ```

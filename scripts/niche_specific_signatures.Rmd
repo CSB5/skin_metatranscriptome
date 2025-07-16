@@ -268,6 +268,8 @@ ggsave(plot=site_median_abun_barplot,
 
 site_median_abun_barplot
 
+write_tsv(site_median_abun_barplot$data, file="../data/source_data/Chia_SourceData_Fig2a.txt")
+
 ```
 ## Panel B
 
@@ -374,7 +376,7 @@ ggsave(filename="../plots/mtx_taxa_balloon_plot.pdf",
 
 taxa_trans_activity_balloon
 
-
+write_tsv(taxa_trans_activity_balloon$data, file="../data/source_data/Chia_SourceData_Fig2b.txt")
 
 ```
 ## Panel C
@@ -692,6 +694,9 @@ ggsave(filename="../plots/contributional_diversity.pdf",
 site_core_module_diversity_dotplot
 
 
+write_tsv(site_core_module_diversity_dotplot$data, 
+          file="../data/source_data/Chia_SourceData_Fig2c.txt")
+
 ```
 
 ## Panel D
@@ -759,6 +764,9 @@ ggsave(plot=staphyloferrin_Tw_pathway_vs_mtx_plot, filename = "../plots/staphylo
 
 staphyloferrin_Tw_pathway_vs_mtx_plot
 
+
+write_tsv(staphyloferrin_Tw_pathway_vs_mtx_plot$data, 
+          file="../data/source_data/Chia_SourceData_Fig2d.txt")
 
 ```
 # Supplemental panels
@@ -846,6 +854,18 @@ beta_ox_Sc_pathway_vs_mtx_plot
 beta_ox_pathway_plots <- ggarrange(beta_ox_Sc_pathway_vs_mtx_plot, beta_ox_Ac_pathway_vs_mtx_plot, common.legend = TRUE)
 
 ggsave(plot=beta_ox_pathway_plots, filename = "../plots/beta_ox_pathway_plots.pdf", width=12, height=8)
+
+beta_ox_Sc_pathway_vs_mtx_plot_df <- beta_ox_Sc_pathway_vs_mtx_plot$data
+beta_ox_Sc_pathway_vs_mtx_plot_df$region <- "Sc"
+
+beta_ox_Ac_pathway_vs_mtx_plot_df <- beta_ox_Ac_pathway_vs_mtx_plot$data
+beta_ox_Ac_pathway_vs_mtx_plot_df$region <- "Ac"
+
+beta_ox_both_pathway_vs_mtx_plot_df <- do.call("rbind", list(beta_ox_Sc_pathway_vs_mtx_plot_df,
+                                                             beta_ox_Ac_pathway_vs_mtx_plot_df))
+
+write_tsv(beta_ox_both_pathway_vs_mtx_plot_df,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig6B.txt")
 
 beta_ox_pathway_plots
 
@@ -946,6 +966,20 @@ galactose_deg_pathway_plots <- multi_facet_pathway_vs_community_abundance_plot_f
 
 
 ggsave(plot=galactose_deg_pathway_plots, filename = "../plots/galactose_deg_pathway_plots.pdf", width=12, height=8)
+
+
+galactose_deg_Sc_pathway_vs_mtx_plot_df <- galactose_deg_Sc_pathway_vs_mtx_plot$data
+galactose_deg_Sc_pathway_vs_mtx_plot_df$region <- "Sc"
+
+galactose_deg_Ac_pathway_vs_mtx_plot_df <- galactose_deg_Ac_pathway_vs_mtx_plot$data
+galactose_deg_Ac_pathway_vs_mtx_plot_df$region <- "Ac"
+
+galactose_deg_both_pathway_vs_mtx_plot_df <- do.call("rbind", list(galactose_deg_Sc_pathway_vs_mtx_plot_df,
+                                                             galactose_deg_Ac_pathway_vs_mtx_plot_df))
+
+write_tsv(galactose_deg_both_pathway_vs_mtx_plot_df,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig6C.txt")
+
 
 
 galactose_deg_pathway_plots
@@ -1098,6 +1132,20 @@ Arg_biosyn_pathway_plots <- multi_facet_pathway_vs_community_abundance_plot_fn(c
 
 ggsave(plot=Arg_biosyn_pathway_plots, filename = "../plots/Arg_biosyn_pathway_plots.pdf", width=12, height=8)
 
+Arg_biosyn_Ch_pathway_vs_mtx_plot_df <- Arg_biosyn_Ch_pathway_vs_mtx_plot$data
+Arg_biosyn_Ch_pathway_vs_mtx_plot_df$region <- "Ch"
+
+Arg_biosyn_Vf_pathway_vs_mtx_plot_df <- Arg_biosyn_Vf_pathway_vs_mtx_plot$data
+Arg_biosyn_Vf_pathway_vs_mtx_plot_df$region <- "Vf"
+
+Arg_biosyn_both_pathway_vs_mtx_plot_df <- do.call("rbind", list(Arg_biosyn_Ch_pathway_vs_mtx_plot_df,
+                                                             Arg_biosyn_Vf_pathway_vs_mtx_plot_df))
+
+write_tsv(Arg_biosyn_both_pathway_vs_mtx_plot_df,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig6D.txt")
+
+
+
 Arg_biosyn_pathway_plots
 
 ```
@@ -1243,6 +1291,9 @@ mtx_pathway_dominated_boxplot_padj
 ggsave(file="../plots/mtx_pathway_dominated_boxplot_padj.pdf",
        plot=mtx_pathway_dominated_boxplot_padj ,
        width=10,height=7)
+
+write_tsv(mtx_pathway_dominated_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig6A.txt")
 
 
 mtx_pathway_dominated_boxplot_padj 

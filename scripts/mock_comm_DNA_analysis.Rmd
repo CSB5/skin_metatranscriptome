@@ -153,6 +153,11 @@ ggplot(data=mock_comm_mgx_k2_species_filt_cor_df, aes(x=log(EZ1_DNA_rel_abun+0.0
   stat_smooth( method = "lm") + scale_color_manual(values=c24)
 
 
+#source data
+write_tsv(mock_comm_mgx_k2_species_filt_cor_df,
+          file="../data/source_data/Chia_SourceData_FigS14.txt")
+
+
 ggsave("../plots/trizol_vs_EZ1_species_DNA_corr.pdf", plot=last_plot())
 
 

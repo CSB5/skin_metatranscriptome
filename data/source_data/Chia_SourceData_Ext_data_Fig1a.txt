@@ -1,0 +1,13 @@
+comparison	value	metric
+MBM166-MBM167	0.9950695772315595	sorensen_similarity
+MBM166-MBM168	0.9917613829782905	sorensen_similarity
+MBM167-MBM168	0.987139458717314	sorensen_similarity
+MBM169-MBM170	0.980548150530637	sorensen_similarity
+MBM169-MBM171	0.9828426555307346	sorensen_similarity
+MBM170-MBM171	0.9922763871592615	sorensen_similarity
+MBM166-MBM167	0.9988446322243152	Pearson_correlation_expressed_pathways
+MBM166-MBM168	0.9984033216749306	Pearson_correlation_expressed_pathways
+MBM167-MBM168	0.9987824664365126	Pearson_correlation_expressed_pathways
+MBM169-MBM170	0.9981058598646092	Pearson_correlation_expressed_pathways
+MBM169-MBM171	0.9973763886149942	Pearson_correlation_expressed_pathways
+MBM170-MBM171	0.9981145344830988	Pearson_correlation_expressed_pathways

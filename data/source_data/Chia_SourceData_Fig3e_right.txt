@@ -1,0 +1,13 @@
+comparison	direction	num_signif_features
+Seb_vs_log_phase	upreg_features	744
+Seb_vs_log_phase	downreg_features	630
+Seb_vs_OS	upreg_features	617
+Seb_vs_OS	downreg_features	491
+Seb_vs_stat_phase	upreg_features	782
+Seb_vs_stat_phase	downreg_features	628
+Tw_vs_log_phase	upreg_features	948
+Tw_vs_log_phase	downreg_features	716
+Tw_vs_OS	upreg_features	984
+Tw_vs_OS	downreg_features	631
+Tw_vs_stat_phase	upreg_features	981
+Tw_vs_stat_phase	downreg_features	633

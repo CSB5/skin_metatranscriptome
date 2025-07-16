@@ -1,0 +1,188 @@
+module_uniq	module	region	site_mean_alpha_diversity	site_mean_beta_diversity	within_sample_class	between_sample_class	diversity_comment	module_desc
+M00005	M00005	Ac	0.19291404195427528	0.5316816846065711	Low within	High between	Low within, High between	PRPP biosynthesis, ribose 5P => PRPP
+M00005	M00005	Ch	0.505298657142564	0.5263853072485096	High within	High between	High within, High between	PRPP biosynthesis, ribose 5P => PRPP
+M00005	M00005	Sc	0.4345477084503155	0.6305739848235797	Low within	High between	Low within, High between	PRPP biosynthesis, ribose 5P => PRPP
+M00005	M00005	Tw	0.46210751536792505	0.7172278767368422	Low within	High between	Low within, High between	PRPP biosynthesis, ribose 5P => PRPP
+M00005	M00005	Vf	0.40425378886321534	0.7771170517135958	Low within	High between	Low within, High between	PRPP biosynthesis, ribose 5P => PRPP
+M00019	M00019	Ac	0.1416574516784928	0.41885681392994345	Low within	Low between	Low within, Low between	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+M00019	M00019	Ch	0.2846389926677482	0.3560576178370585	Low within	Low between	Low within, Low between	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+M00019	M00019	Sc	0.28837977611813553	0.5273347845924808	Low within	High between	Low within, High between	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+M00019	M00019	Tw	0.35391193161452705	0.8192997390391711	Low within	High between	Low within, High between	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+M00019	M00019	Vf	0.14341501490890465	0.6101488749213296	Low within	High between	Low within, High between	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+M00020	M00020	Ac	0.060898886460100964	0.26667114574900697	Low within	Low between	Low within, Low between	Serine biosynthesis, glycerate-3P => serine
+M00020	M00020	Ch	0.37482813798510195	0.5117979802957933	Low within	High between	Low within, High between	Serine biosynthesis, glycerate-3P => serine
+M00020	M00020	Sc	0.3445208232895905	0.5543109111162616	Low within	High between	Low within, High between	Serine biosynthesis, glycerate-3P => serine
+M00049	M00049	Ac	0.11616534093778041	0.5868049970438246	Low within	High between	Low within, High between	Adenine ribonucleotide biosynthesis, IMP => ADP,ATP
+M00049	M00049	Ch	0.4447971348141074	0.4805201613937987	Low within	Low between	Low within, Low between	Adenine ribonucleotide biosynthesis, IMP => ADP,ATP
+M00049	M00049	Sc	0.457908181629817	0.5939797990037851	Low within	High between	Low within, High between	Adenine ribonucleotide biosynthesis, IMP => ADP,ATP
+M00049	M00049	Tw	0.4222347574363771	0.7146762033776245	Low within	High between	Low within, High between	Adenine ribonucleotide biosynthesis, IMP => ADP,ATP
+M00050	M00050	Ac	0.11420583054363821	0.5431831402191755	Low within	High between	Low within, High between	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+M00050	M00050	Ch	0.521103590325694	0.5755735620296041	High within	High between	High within, High between	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+M00050	M00050	Sc	0.47845786727820744	0.6232556022107634	Low within	High between	Low within, High between	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+M00050	M00050	Tw	0.3828360399181308	0.7553804307595041	Low within	High between	Low within, High between	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+M00050	M00050	Vf	0.16787677507199508	0.7868777482580332	Low within	High between	Low within, High between	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+M00066	M00066	Ac	0.027201152629528862	0.27333904935930925	Low within	Low between	Low within, Low between	Lactosylceramide biosynthesis
+M00066	M00066	Ch	0.1762394838035079	0.2573895560075779	Low within	Low between	Low within, Low between	Lactosylceramide biosynthesis
+M00073	M00073	Ch	0.12342276638509883	0.15800074161674102	Low within	Low between	Low within, Low between	N-glycan precursor trimming
+M00088	M00088	Ac	0.13218010179567097	0.5255415341257476	Low within	High between	Low within, High between	Ketone body biosynthesis, acetyl-CoA => acetoacetate/3-hydroxybutyrate/acetone
+M00088	M00088	Ch	0.33033699198750127	0.4531657058380115	Low within	Low between	Low within, Low between	Ketone body biosynthesis, acetyl-CoA => acetoacetate/3-hydroxybutyrate/acetone
+M00088	M00088	Sc	0.3408544655078812	0.61314327745067565	Low within	High between	Low within, High between	Ketone body biosynthesis, acetyl-CoA => acetoacetate/3-hydroxybutyrate/acetone
+M00088	M00088	Tw	0.3475387593039407	0.7289046173898099	Low within	High between	Low within, High between	Ketone body biosynthesis, acetyl-CoA => acetoacetate/3-hydroxybutyrate/acetone
+M00093	M00093	Ac	0.02843432489185332	0.2691361043706235	Low within	Low between	Low within, Low between	Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE
+M00093	M00093	Ch	0.17988160578609727	0.2068406135045362	Low within	Low between	Low within, Low between	Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE
+M00093	M00093	Sc	0.21106517898615093	0.5521417062864488	Low within	High between	Low within, High between	Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE
+M00100	M00100	Ac	0.06499469722064041	0.3548119979881447	Low within	Low between	Low within, Low between	Sphingosine degradation
+M00100	M00100	Ch	0.1892321460984559	0.21621362457799478	Low within	Low between	Low within, Low between	Sphingosine degradation
+M00100	M00100	Sc	0.247062894449715	0.4752876485328417	Low within	Low between	Low within, Low between	Sphingosine degradation
+M00102	M00102	Ch	0.1516334409573601	0.2129087066046563	Low within	Low between	Low within, Low between	Ergocalciferol biosynthesis, squalene 2,3-epoxide => ergosterol/ergocalciferol
+M00116	M00116	Tw	0.2836193484154566	0.6954212126755247	Low within	High between	Low within, High between	Menaquinone biosynthesis, chorismate (+ polyprenyl-PP) => menaquinol
+M00119	M00119-1	Tw	0.33446130152350406	0.697338847391116	Low within	High between	Low within, High between	Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+M00119	M00119	Ac	0.1642170124667773	0.505912452929397	Low within	High between	Low within, High between	Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+M00119	M00119	Ch	0.4356371955640454	0.5399641937960962	Low within	High between	Low within, High between	Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+M00119	M00119	Sc	0.4799019684645132	0.6273214440978796	Low within	High between	Low within, High between	Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+M00119	M00119	Tw	0.3986005703860199	0.7360203812462693	Low within	High between	Low within, High between	Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+M00122	M00122-1	Ch	0.138376005253826	0.11716468157421049	Low within	Low between	Low within, Low between	Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+M00122	M00122-1	Sc	0.060673547897958785	0.2555682049930521	Low within	Low between	Low within, Low between	Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+M00122	M00122-2	Ch	0.12589070710661124	0.11449309394294191	Low within	Low between	Low within, Low between	Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+M00127	M00127-1	Ch	0.43075281218931516	0.4751562254558329	Low within	Low between	Low within, Low between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+M00127	M00127-1	Sc	0.2623067142224499	0.5681504337695249	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+M00127	M00127-1	Tw	0.3747700992188061	0.6762242910103076	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+M00127	M00127	Ch	0.20866906639535623	0.5114426484747024	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+M00127	M00127	Tw	0.33073688943040824	0.7377446107877925	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+M00133	M00133-1	Ac	0.09381905425094042	0.3578994140748412	Low within	Low between	Low within, Low between	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00133	M00133-1	Ch	0.1827047925512969	0.16131615265880428	Low within	Low between	Low within, Low between	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00133	M00133-1	Sc	0.25682476050103564	0.4752757357313752	Low within	Low between	Low within, Low between	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00133	M00133-2	Ac	0.08364075089327339	0.28192415253999703	Low within	Low between	Low within, Low between	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00133	M00133-2	Ch	0.3757523825331696	0.5497199063329528	Low within	High between	Low within, High between	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00133	M00133-2	Sc	0.3860787364970827	0.5331921987127732	Low within	High between	Low within, High between	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00133	M00133-2	Vf	0.12353973435516527	0.59088208408917	Low within	High between	Low within, High between	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00134	M00134	Ac	0.11160573753957337	0.4475793975890501	Low within	Low between	Low within, Low between	Polyamine biosynthesis, arginine => ornithine => putrescine
+M00134	M00134	Ch	0.3910540495188056	0.5175332518336029	Low within	High between	Low within, High between	Polyamine biosynthesis, arginine => ornithine => putrescine
+M00134	M00134	Sc	0.34682063572715305	0.6274483096447366	Low within	High between	Low within, High between	Polyamine biosynthesis, arginine => ornithine => putrescine
+M00169	M00169	Ac	0.17460127926717517	0.5885081526021266	Low within	High between	Low within, High between	CAM (Crassulacean acid metabolism), light
+M00169	M00169	Ch	0.4304861280462147	0.47731810135056196	Low within	Low between	Low within, Low between	CAM (Crassulacean acid metabolism), light
+M00169	M00169	Sc	0.44947291090014907	0.5879353980463212	Low within	High between	Low within, High between	CAM (Crassulacean acid metabolism), light
+M00169	M00169	Tw	0.35475277774747804	0.7165858890068962	Low within	High between	Low within, High between	CAM (Crassulacean acid metabolism), light
+M00169	M00169	Vf	0.3139393737142455	0.742322291171701	Low within	High between	Low within, High between	CAM (Crassulacean acid metabolism), light
+M00170	M00170	Ac	0.07749398650649167	0.36703483958425537	Low within	Low between	Low within, Low between	C4-dicarboxylic acid cycle, phosphoenolpyruvate carboxykinase type
+M00170	M00170	Ch	0.2872502402837763	0.29514574560859	Low within	Low between	Low within, Low between	C4-dicarboxylic acid cycle, phosphoenolpyruvate carboxykinase type
+M00170	M00170	Sc	0.25426813419793554	0.4901486519446885	Low within	Low between	Low within, Low between	C4-dicarboxylic acid cycle, phosphoenolpyruvate carboxykinase type
+M00344	M00344	Ac	0.08511939836230684	0.3249812163983679	Low within	Low between	Low within, Low between	Formaldehyde assimilation, xylulose monophosphate pathway
+M00344	M00344	Ch	0.3157641501476404	0.28083635438796434	Low within	Low between	Low within, Low between	Formaldehyde assimilation, xylulose monophosphate pathway
+M00344	M00344	Sc	0.29101229897467906	0.4580534586282015	Low within	Low between	Low within, Low between	Formaldehyde assimilation, xylulose monophosphate pathway
+M00364	M00364	Ac	0.17707701330860348	0.46793240301920547	Low within	Low between	Low within, Low between	C10-C20 isoprenoid biosynthesis, bacteria
+M00364	M00364	Ch	0.4511791927310738	0.5212296903725777	Low within	High between	Low within, High between	C10-C20 isoprenoid biosynthesis, bacteria
+M00364	M00364	Sc	0.42937542844291526	0.6389640784733998	Low within	High between	Low within, High between	C10-C20 isoprenoid biosynthesis, bacteria
+M00364	M00364	Tw	0.3865449043508985	0.7564969349834354	Low within	High between	Low within, High between	C10-C20 isoprenoid biosynthesis, bacteria
+M00365	M00365	Ac	0.17739773118440408	0.46793891477426014	Low within	Low between	Low within, Low between	C10-C20 isoprenoid biosynthesis, archaea
+M00365	M00365	Ch	0.4570673600407409	0.521950606590544	Low within	High between	Low within, High between	C10-C20 isoprenoid biosynthesis, archaea
+M00365	M00365	Sc	0.432860562387396	0.6390237804562295	Low within	High between	Low within, High between	C10-C20 isoprenoid biosynthesis, archaea
+M00365	M00365	Tw	0.40306935556513324	0.7675204509846374	Low within	High between	Low within, High between	C10-C20 isoprenoid biosynthesis, archaea
+M00367	M00367	Ac	0.0657511427868763	0.308785181648337	Low within	Low between	Low within, Low between	C10-C20 isoprenoid biosynthesis, non-plant eukaryotes
+M00367	M00367	Ch	0.12872310155592442	0.13995806902172842	Low within	Low between	Low within, Low between	C10-C20 isoprenoid biosynthesis, non-plant eukaryotes
+M00367	M00367	Sc	0.26616570027285535	0.4510391828535046	Low within	Low between	Low within, Low between	C10-C20 isoprenoid biosynthesis, non-plant eukaryotes
+M00373	M00373-1	Ch	0.21272931864980474	0.1976019529227423	Low within	Low between	Low within, Low between	Ethylmalonyl pathway
+M00373	M00373-1	Sc	0.08289686270015777	0.16913322669610617	Low within	Low between	Low within, Low between	Ethylmalonyl pathway
+M00415	M00415	Ch	0.09378756878119945	0.11683235098736368	Low within	Low between	Low within, Low between	Fatty acid elongation in endoplasmic reticulum
+M00432	M00432	Ac	0.1158720709638032	0.46633448284690565	Low within	Low between	Low within, Low between	Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate
+M00432	M00432	Ch	0.3368533507543982	0.5450081616091712	Low within	High between	Low within, High between	Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate
+M00432	M00432	Sc	0.4077721214242342	0.5758885004609227	Low within	High between	Low within, High between	Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate
+M00525	M00525	Tw	0.2132787082573053	0.6371874237810958	Low within	High between	Low within, High between	Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+M00554	M00554	Ac	0.12094436317160157	0.3691532081027429	Low within	Low between	Low within, Low between	Nucleotide sugar biosynthesis, galactose => UDP-galactose
+M00554	M00554	Ch	0.3568898254865193	0.5113174478342771	Low within	High between	Low within, High between	Nucleotide sugar biosynthesis, galactose => UDP-galactose
+M00554	M00554	Sc	0.39741787330268175	0.5526441624144166	Low within	High between	Low within, High between	Nucleotide sugar biosynthesis, galactose => UDP-galactose
+M00554	M00554	Vf	0.1727001769019133	0.6798027354124068	Low within	High between	Low within, High between	Nucleotide sugar biosynthesis, galactose => UDP-galactose
+M00577	M00577	Tw	0.06802658373990055	0.3150843878594888	Low within	Low between	Low within, Low between	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin
+M00579	M00579	Tw	0.42191409635036553	0.7313018865266814	Low within	High between	Low within, High between	Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate
+M00609	M00609	Tw	0.26329337286608984	0.6521413734757083	Low within	High between	Low within, High between	Cysteine biosynthesis, methionine => cysteine
+M00621	M00621	Ac	0.15161398962143394	0.5588998464998784	Low within	High between	Low within, High between	Glycine cleavage system
+M00621	M00621	Ch	0.4817780560464484	0.5700875054064052	Low within	High between	Low within, High between	Glycine cleavage system
+M00621	M00621	Sc	0.42782991967516665	0.6478542690074711	Low within	High between	Low within, High between	Glycine cleavage system
+M00621	M00621	Tw	0.4353595844979777	0.7477445853336339	Low within	High between	Low within, High between	Glycine cleavage system
+M00621	M00621	Vf	0.2371117913124862	0.7377852862928517	Low within	High between	Low within, High between	Glycine cleavage system
+M00632	M00632	Ac	0.09297045940859712	0.3786492724983935	Low within	Low between	Low within, Low between	Galactose degradation, Leloir pathway, galactose => alpha-D-glucose-1P
+M00632	M00632	Ch	0.325213877541939	0.5338080862821655	Low within	High between	Low within, High between	Galactose degradation, Leloir pathway, galactose => alpha-D-glucose-1P
+M00632	M00632	Sc	0.3739450620519177	0.6240254326278909	Low within	High between	Low within, High between	Galactose degradation, Leloir pathway, galactose => alpha-D-glucose-1P
+M00700	M00700	Ch	0.21269614558856104	0.546904058310248	Low within	High between	Low within, High between	Multidrug resistance, efflux pump AbcA
+M00700	M00700	Sc	0.15046318455911573	0.41253763265500865	Low within	Low between	Low within, Low between	Multidrug resistance, efflux pump AbcA
+M00700	M00700	Tw	0.2631376809526507	0.6068568449219774	Low within	High between	Low within, High between	Multidrug resistance, efflux pump AbcA
+M00702	M00702	Ch	0.2363132016398103	0.5068850984894174	Low within	High between	Low within, High between	Multidrug resistance, efflux pump NorB
+M00702	M00702	Tw	0.31665947094972496	0.6791334796769616	Low within	High between	Low within, High between	Multidrug resistance, efflux pump NorB
+M00704	M00704	Ch	0.2312453765225984	0.4934985052043266	Low within	Low between	Low within, Low between	Tetracycline resistance, efflux pump Tet38
+M00704	M00704	Sc	0.2113947063252162	0.5924999893579647	Low within	High between	Low within, High between	Tetracycline resistance, efflux pump Tet38
+M00725	M00725	Tw	0.2223743855060735	0.6737916199005592	Low within	High between	Low within, High between	Cationic antimicrobial peptide (CAMP) resistance, dltABCD operon
+M00726	M00726	Tw	0.3219158843466957	0.6866944541135201	Low within	High between	Low within, High between	Cationic antimicrobial peptide (CAMP) resistance, lysyl-phosphatidylglycerol (L-PG) synthase MprF
+M00730	M00730	Tw	0.2223743855060735	0.6737916199005592	Low within	High between	Low within, High between	Cationic antimicrobial peptide (CAMP) resistance, VraFG transporter
+M00785	M00785-1	Ch	0.13034791630850334	0.6762169895451794	Low within	High between	Low within, High between	Cycloserine biosynthesis, arginine/serine => cycloserine
+M00785	M00785-1	Sc	0.11325856005439312	0.6320320538083023	Low within	High between	Low within, High between	Cycloserine biosynthesis, arginine/serine => cycloserine
+M00844	M00844	Ch	0.3660850681281429	0.4889865707839492	Low within	Low between	Low within, Low between	Arginine biosynthesis, ornithine => arginine
+M00844	M00844	Sc	0.4351481551976271	0.617814466572218	Low within	High between	Low within, High between	Arginine biosynthesis, ornithine => arginine
+M00844	M00844	Tw	0.3657409859793751	0.7090911215583731	Low within	High between	Low within, High between	Arginine biosynthesis, ornithine => arginine
+M00844	M00844	Vf	0.12600325369074367	0.8174567947308775	Low within	High between	Low within, High between	Arginine biosynthesis, ornithine => arginine
+M00861	M00861	Ac	0.0655164115470587	0.3554778684237204	Low within	Low between	Low within, Low between	beta-Oxidation, peroxisome, VLCFA
+M00861	M00861	Ch	0.23384837261484745	0.2588302306093514	Low within	Low between	Low within, Low between	beta-Oxidation, peroxisome, VLCFA
+M00861	M00861	Sc	0.31496751821148855	0.4954920141502	Low within	Low between	Low within, Low between	beta-Oxidation, peroxisome, VLCFA
+M00868	M00868	Ch	0.17790822778692156	0.22288280726828907	Low within	Low between	Low within, Low between	Heme biosynthesis, animals and fungi, glycine => heme
+M00868	M00868	Sc	0.24320222331572783	0.49158620781536666	Low within	Low between	Low within, Low between	Heme biosynthesis, animals and fungi, glycine => heme
+M00876	M00876	Tw	0.25420145223454776	0.682518354736004	Low within	High between	Low within, High between	Staphyloferrin A biosynthesis, L-ornithine => staphyloferrin A
+M00881	M00881	Ac	0.11571960256436738	0.5563492062517145	Low within	High between	Low within, High between	Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+M00881	M00881	Ch	0.4752497826171746	0.5362590988864228	Low within	High between	Low within, High between	Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+M00881	M00881	Sc	0.4975254521073842	0.6256608110469908	Low within	High between	Low within, High between	Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+M00881	M00881	Tw	0.4313024799311324	0.75610615637456835	Low within	High between	Low within, High between	Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+M00881	M00881	Vf	0.31529910680267825	0.6535410383018765	Low within	High between	Low within, High between	Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+M00882	M00882	Ac	0.11844047383265716	0.5933100132921867	Low within	High between	Low within, High between	Lipoic acid biosynthesis, eukaryotes, octanoyl-ACP => dihydrolipoyl-H
+M00882	M00882	Ch	0.4653492902492616	0.5161246784294459	Low within	High between	Low within, High between	Lipoic acid biosynthesis, eukaryotes, octanoyl-ACP => dihydrolipoyl-H
+M00882	M00882	Sc	0.52499735989599	0.6122631546274647	High within	High between	High within, High between	Lipoic acid biosynthesis, eukaryotes, octanoyl-ACP => dihydrolipoyl-H
+M00882	M00882	Tw	0.4167159644256793	0.7508870012833292	Low within	High between	Low within, High between	Lipoic acid biosynthesis, eukaryotes, octanoyl-ACP => dihydrolipoyl-H
+M00884	M00884	Ac	0.11844047383265716	0.5933100132921867	Low within	High between	Low within, High between	Lipoic acid biosynthesis, octanoyl-CoA => dihydrolipoyl-E2
+M00884	M00884	Ch	0.4653492902492616	0.5161246784294459	Low within	High between	Low within, High between	Lipoic acid biosynthesis, octanoyl-CoA => dihydrolipoyl-E2
+M00884	M00884	Sc	0.52499735989599	0.6122631546274647	High within	High between	High within, High between	Lipoic acid biosynthesis, octanoyl-CoA => dihydrolipoyl-E2
+M00884	M00884	Tw	0.4167159644256793	0.7508870012833292	Low within	High between	Low within, High between	Lipoic acid biosynthesis, octanoyl-CoA => dihydrolipoyl-E2
+M00892	M00892	Ch	0.09420507309712986	0.1503468472209076	Low within	Low between	Low within, Low between	UDP-N-acetyl-D-glucosamine biosynthesis, eukaryotes, glucose => UDP-GlcNAc
+M00893	M00893-1	Ac	0.039919562111220365	0.23931071082205954	Low within	Low between	Low within, Low between	Lovastatin biosynthesis, malonyl-CoA => lovastatin acid
+M00893	M00893-1	Ch	0.39056234040355303	0.46223952143095076	Low within	Low between	Low within, Low between	Lovastatin biosynthesis, malonyl-CoA => lovastatin acid
+M00893	M00893-1	Sc	0.29932651050068027	0.5410935605989025	Low within	High between	Low within, High between	Lovastatin biosynthesis, malonyl-CoA => lovastatin acid
+M00893	M00893-1	Tw	0.04738914007955044	0.4233713653049674	Low within	Low between	Low within, Low between	Lovastatin biosynthesis, malonyl-CoA => lovastatin acid
+M00895	M00895-1	Ch	0.35099749361664034	0.39713451566567626	Low within	Low between	Low within, Low between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00895	M00895-1	Sc	0.18212238287334773	0.5104497125534124	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00895	M00895-1	Tw	0.3538514481834435	0.6827833519365392	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00895	M00895-2	Ch	0.08288601710952347	0.07941112778755133	Low within	Low between	Low within, Low between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00895	M00895-2	Sc	0.042533354960799345	0.2226321743169132	Low within	Low between	Low within, Low between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00895	M00895-2	Tw	0.20578455770779439	0.5794839829153828	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00895	M00895	Ch	0.20866906639535623	0.5114426484747024	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00895	M00895	Tw	0.33073688943040824	0.7377446107877925	Low within	High between	Low within, High between	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+M00897	M00897	Ac	0.08995795001692986	0.1689857803931942	Low within	Low between	Low within, Low between	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP
+M00897	M00897	Ch	0.1301256071562676	0.23399691874676232	Low within	Low between	Low within, Low between	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP
+M00897	M00897	Sc	0.1160704730077125	0.34942988161951555	Low within	Low between	Low within, Low between	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP
+M00897	M00897	Vf	0.08478472406373339	0.5101063941316435	Low within	High between	Low within, High between	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP
+M00898	M00898	Ac	0.08995795001692986	0.1689857803931942	Low within	Low between	Low within, Low between	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+M00898	M00898	Ch	0.1301256071562676	0.23399691874676232	Low within	Low between	Low within, Low between	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+M00898	M00898	Sc	0.1160704730077125	0.34942988161951555	Low within	Low between	Low within, Low between	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+M00898	M00898	Vf	0.08478472406373339	0.5101063941316435	Low within	High between	Low within, High between	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+M00899	M00899	Ch	0.3085892559887489	0.2634733058477974	Low within	Low between	Low within, Low between	Thiamine salvage pathway, HMP/HET => TMP
+M00899	M00899	Sc	0.2077148955547962	0.3967986809317931	Low within	Low between	Low within, Low between	Thiamine salvage pathway, HMP/HET => TMP
+M00899	M00899	Tw	0.38762666807269147	0.7268458941922822	Low within	High between	Low within, High between	Thiamine salvage pathway, HMP/HET => TMP
+M00899	M00899	Vf	0.16038590313024484	0.6537539479742663	Low within	High between	Low within, High between	Thiamine salvage pathway, HMP/HET => TMP
+M00911	M00911-1	Ac	0.0903000770079526	0.39262783007857593	Low within	Low between	Low within, Low between	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+M00911	M00911-1	Ch	0.3345297200482335	0.46251331844369253	Low within	Low between	Low within, Low between	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+M00911	M00911-1	Sc	0.4000470460979965	0.5230521946993135	Low within	High between	Low within, High between	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+M00911	M00911-2	Sc	0.24244455834595066	0.47379036147275067	Low within	Low between	Low within, Low between	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+M00913	M00913-1	Ac	0.14921029012382409	0.5340052848527295	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-1	Ch	0.42742474020064913	0.6044403432374975	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-1	Sc	0.356143873951247	0.590222709903769	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-1	Tw	0.40146683084418805	0.6651124274917257	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-1	Vf	0.2642346999326261	0.5662468058835134	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-2	Ac	0.13156114906184124	0.5568979010403732	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-2	Ch	0.41756593103977097	0.5838171197668452	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-2	Sc	0.3340918379459096	0.6724147030118429	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913-2	Tw	0.36415226419677726	0.7310805959651662	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913	Ac	0.15711024804526744	0.6044744518696011	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913	Ch	0.44619529446557776	0.5472482494092985	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913	Sc	0.4599665010772764	0.6404122051038537	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00913	M00913	Tw	0.42578762936867576	0.7399248342281766	Low within	High between	Low within, High between	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00926	M00926	Tw	0.3169357949100572	0.7113283511198288	Low within	High between	Low within, High between	Heme biosynthesis, bacteria, glutamyl-tRNA => coproporphyrin III => heme
+M00950	M00950	Tw	0.057093109611809786	0.2973349697136371	Low within	Low between	Low within, Low between	Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin
+M00972	M00972	Ac	0.14500814006587856	0.4693121392431126	Low within	Low between	Low within, Low between	Proline metabolism
+M00972	M00972	Ch	0.36011549288839534	0.46379143937406125	Low within	Low between	Low within, Low between	Proline metabolism
+M00972	M00972	Sc	0.4171900582467815	0.6384453684438844	Low within	High between	Low within, High between	Proline metabolism
+M00972	M00972	Tw	0.34507130060154684	0.7507159387226027	Low within	High between	Low within, High between	Proline metabolism

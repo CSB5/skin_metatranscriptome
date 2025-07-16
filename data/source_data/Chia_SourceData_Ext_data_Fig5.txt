@@ -1,0 +1,51 @@
+Description	NES	GO_slim_parent_term	organism	GO_level	direction	comparison
+ribosomal large subunit assembly	-3.435308893789872	protein-containing complex assembly	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+ribosomal small subunit assembly	-3.4863634850874297	protein-containing complex assembly	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+glucose catabolic process	-2.155082029938123	carbohydrate metabolic process	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+cotranslational protein targeting to membrane	-4.557409359515426	NA	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+NADH regeneration	-3.088945491084266	NA	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+proton motive force-driven ATP synthesis	-2.8625847840167733	NA	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+canonical glycolysis	-2.7787758356005163	generation of precursor metabolites and energy	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+canonical glycolysis	-2.7787758356005163	carbohydrate metabolic process	Bacteria	Biological process	enriched_in_Vf	Ch_vs_Vf
+large ribosomal subunit rRNA binding	-2.7025165239247535	nucleic acid binding	Bacteria	Molecular function	enriched_in_Vf	Ch_vs_Vf
+mitotic cell cycle	1.3300041168745036	NA	Fungi	Biological process	enriched_in_Ch	Ch_vs_Vf
+protein modification process	1.2224539061622408	NA	Fungi	Biological process	enriched_in_Ch	Ch_vs_Vf
+proton motive force-driven ATP synthesis	-2.0220953212872375	nitrogen compound metabolic process	Fungi	Biological process	enriched_in_Vf	Ch_vs_Vf
+proton motive force-driven ATP synthesis	-2.0220953212872375	metabolic process	Fungi	Biological process	enriched_in_Vf	Ch_vs_Vf
+antibiotic catabolic process	-2.5589703838703644	metabolic process	Fungi	Biological process	enriched_in_Vf	Ch_vs_Vf
+aromatic compound biosynthetic process	1.2328197162136412	metabolic process	Fungi	Biological process	enriched_in_Ch	Ch_vs_Vf
+cellular response to nutrient levels	1.4227367578696388	NA	Fungi	Biological process	enriched_in_Ch	Ch_vs_Vf
+protein modification process	1.2224539061622408	nitrogen compound metabolic process	Fungi	Biological process	enriched_in_Ch	Ch_vs_Vf
+protein modification process	1.2224539061622408	metabolic process	Fungi	Biological process	enriched_in_Ch	Ch_vs_Vf
+cellular oxidant detoxification	-2.3952120303253976	response to chemical	Fungi	Biological process	enriched_in_Vf	Ch_vs_Vf
+DNA binding	1.417991680968893	nucleic acid binding	Fungi	Molecular function	enriched_in_Ch	Ch_vs_Vf
+antioxidant activity	-2.448937788355474	antioxidant activity	Fungi	Molecular function	enriched_in_Vf	Ch_vs_Vf
+RNA methylation	2.0561714156818347	nitrogen compound metabolic process	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+RNA methylation	2.0561714156818347	RNA metabolic process	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+tricarboxylic acid cycle	2.1159553400324684	generation of precursor metabolites and energy	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+amino acid metabolic process	1.4673001738628015	NA	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+amino acid transport	1.8999596573018849	transport	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+thiamine biosynthetic process	2.059925047914107	nitrogen compound metabolic process	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+thiamine biosynthetic process	2.059925047914107	small molecule metabolic process	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+transposition	-2.229815454480479	NA	Bacteria	Biological process	enriched_in_Vf	Tw_vs_Vf
+sodium ion transmembrane transport	1.9490985704709447	transport	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+cell cycle DNA replication	2.081440904044286	DNA metabolic process	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+cell cycle DNA replication	2.081440904044286	nitrogen compound metabolic process	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+protoporphyrinogen IX metabolic process	2.0547491872954122	nitrogen compound metabolic process	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+carboxylic acid transport	1.869274019255907	transport	Bacteria	Biological process	enriched_in_Tw	Tw_vs_Vf
+fibronectin binding	-1.809695742617246	NA	Bacteria	Molecular function	enriched_in_Vf	Tw_vs_Vf
+DNA helicase activity	2.0107165407884997	catalytic activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+exonuclease activity	1.9853177865822274	catalytic activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+exonuclease activity	1.9853177865822274	hydrolase activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+peroxidase activity	-1.8329401159714078	catalytic activity	Bacteria	Molecular function	enriched_in_Vf	Tw_vs_Vf
+peroxidase activity	-1.8329401159714078	antioxidant activity	Bacteria	Molecular function	enriched_in_Vf	Tw_vs_Vf
+peroxidase activity	-1.8329401159714078	oxidoreductase activity	Bacteria	Molecular function	enriched_in_Vf	Tw_vs_Vf
+RNA methyltransferase activity	1.9088976320182758	catalytic activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+RNA methyltransferase activity	1.9088976320182758	transferase activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+antioxidant activity	-1.7780759344482753	antioxidant activity	Bacteria	Molecular function	enriched_in_Vf	Tw_vs_Vf
+kinase activity	1.5096531932946629	transferase activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+kinase activity	1.5096531932946629	catalytic activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+hydrolase activity, acting on ester bonds	1.5842035149164568	catalytic activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+hydrolase activity, acting on ester bonds	1.5842035149164568	hydrolase activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+ligase activity, forming carbon-nitrogen bonds	1.7754881478426408	catalytic activity	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf
+ribonucleotide binding	2.107554069059313	NA	Bacteria	Molecular function	enriched_in_Tw	Tw_vs_Vf

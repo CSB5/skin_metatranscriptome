@@ -262,4 +262,42 @@ mtx_microbe_Tw_rarefaction
 
 ```
 
+Write source data
 
+```{r}
+
+mtx_microbe_Sc_rarefaction_df <- mtx_microbe_Sc_rarefaction$data
+
+mtx_microbe_Ch_rarefaction_df <- mtx_microbe_Ch_rarefaction$data
+
+mtx_microbe_Ac_rarefaction_df <- mtx_microbe_Ac_rarefaction$data
+
+mtx_microbe_Vf_rarefaction_df <- mtx_microbe_Vf_rarefaction$data
+
+mtx_microbe_Tw_rarefaction_df <- mtx_microbe_Tw_rarefaction$data
+
+
+mtx_microbe_Sc_rarefaction_df$region <- "Sc"
+
+mtx_microbe_Ch_rarefaction_df$region <- "Ch"
+
+mtx_microbe_Ac_rarefaction_df$region <- "Ac"
+
+mtx_microbe_Vf_rarefaction_df$region <- "Vf"
+
+mtx_microbe_Tw_rarefaction_df$region <- "Tw"
+
+
+mtx_microbe_rarefaction_source_data <- do.call("rbind", list(mtx_microbe_Sc_rarefaction_df,
+                                                             mtx_microbe_Ch_rarefaction_df,
+                                                             mtx_microbe_Ac_rarefaction_df,
+                                                             mtx_microbe_Vf_rarefaction_df,
+                                                             mtx_microbe_Tw_rarefaction_df))
+
+
+
+write_tsv(mtx_microbe_rarefaction_source_data,
+          file="../data/source_data/Chia_SourceData_FigS2.txt")
+
+
+```

@@ -91,7 +91,7 @@ mtx_stats_chosen$MICROBE_COUNT_MINUS_CONTAM <- mtx_stats_chosen$MICROBE_COUNT - 
 
 ```
 
-## Panel A
+## Panel B
 
 Box plot of % of reads functionally annotated by the workflow in this paper vs HUMAnN3 default databases.
 
@@ -144,10 +144,13 @@ pilot_cohort_mtx_vs_humann3_boxplot <- ggpaired(pilot_cohort_mtx_vs_humann3, x =
 ggsave(plot=pilot_cohort_mtx_vs_humann3_boxplot , 
        filename = "../plots/pilot_cohort_mtx_vs_humann3_boxplot.pdf", width =7, height=5 )
 
+write_tsv(pilot_cohort_mtx_vs_humann3_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig1b.txt")
+
 pilot_cohort_mtx_vs_humann3_boxplot
 
 ```
-## Panel B
+## Panel C
 
 Boxplot of RNA quality measurements for extracted RNAs across body sites for the full cohort 
 (n=24, 23, 19, 18, 18 for scalp [Sc], cheek [Ch], antecubital fossa [Ac], volar forearm [Vf] and toe web [Tw] respectively).
@@ -169,13 +172,15 @@ main_cohort_dv200_boxplot <- ggplot(main_cohort_QC %>% dplyr::filter(!is.na(DV20
 
 ggsave(plot=main_cohort_dv200_boxplot, filename = "../plots/main_cohort_dv200_boxplot.pdf", width =7, height=5)
 
+write_tsv(main_cohort_dv200_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig1c.txt")
 
 main_cohort_dv200_boxplot
 
 ```
 
 
-## Panel C
+## Panel D
 
 Boxplot of total number and the number of microbial read pairs for metagenomes across body sites for the full cohort.
 
@@ -198,7 +203,8 @@ mgx_read_stats_boxplot <- ggplot(mgx_stats_for_plot_fmt %>% mutate(region= fct_r
                                      cat=fct_relevel(cat, "before_rm", "after_rm")) %>% 
          mutate(cat = recode(cat, "before_rm" = "All reads", 
                             "after_rm" = "microbial reads",
-                            "after_rm_minus_contam"= "skin microbial reads")), 
+                            "after_rm_minus_contam"= "skin microbial reads")) %>%
+           dplyr::filter(cat != "microbial reads"), 
        aes(x=region, y=read_pairs, fill=cat)) + theme_classic() + geom_boxplot() + ggtitle("Metagenomes (n = 102)") 
 
 ggsave(plot=mgx_read_stats_boxplot, filename = "../plots/mgx_read_stats_boxplot.pdf")
@@ -214,6 +220,9 @@ min(mgx_stats_chosen$est_percent_microbial_contam) #0.09%
 #Paired metagenomes were sequenced to sufficient depth to obtain a median of > 5.5 million microbial read pairs after filtering for human reads and contaminants
 median(mgx_stats_chosen$MICROBE_COUNT_MINUS_CONTAM)
 
+
+write_tsv(mgx_read_stats_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig1d.txt")
 
 
 mgx_read_stats_boxplot
@@ -236,7 +245,7 @@ min(mtx_stats_chosen$est_percent_microbial_contam) #0.02%
 ```
 
 
-## Panel D
+## Panel E
 
 Boxplot of the percentage of microbial reads that do not map to the human genome (hg38) for skin metatranscriptomes (before deduplication) and metagenomes for the full cohort. The p-value for the paired Wilcoxon signed rank test is shown.
 
@@ -281,6 +290,9 @@ ggsave(plot=mtx_mgx_non_human_percent_boxplot,
        filename = "../plots/mtx_mgx_non_human_percent.pdf", width =7, height=5 )
 
 
+write_tsv(mtx_mgx_non_human_percent_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig1e.txt")
+
 
 mtx_mgx_non_human_percent_boxplot
 
@@ -288,7 +300,7 @@ mtx_mgx_non_human_percent_boxplot
 ```
 
 
-## Panel E
+## Panel F
 
 Boxplot showing the proportion of microbial reads functionally annotated by our custom workflow across different skin metatranscriptomes and metagenomes for the full cohort.
 
@@ -364,13 +376,17 @@ mtx_mgx_proportion_microbial_annotated$sample_type <- factor(mtx_mgx_proportion_
                                                         levels=c("DNA", "DNA_non_contam", "RNA", "RNA_non_contam"))
 
 
-mtx_mgx_proportion_microbial_annotated_boxplot <- ggplot(mtx_mgx_proportion_microbial_annotated,
-       aes(x=region, fill=sample_type ,y=MICROBE_COUNT_PROPORTION_ANNOTATED)) + scale_fill_manual(values=c("#648FFF","#785EF0",
-                                                                                                           "#FE6100","#FFB000"))+
+mtx_mgx_proportion_microbial_annotated_boxplot <- ggplot(mtx_mgx_proportion_microbial_annotated %>%
+                                                           dplyr::filter(sample_type %in% c("DNA_non_contam",
+                                                                                            "RNA_non_contam")),
+       aes(x=region, fill=sample_type ,y=MICROBE_COUNT_PROPORTION_ANNOTATED)) + scale_fill_manual(values=c("#648FFF","#FFB000"))+
   theme_classic() + geom_boxplot() + ylab("Proportion of annotated microbial reads")
 
 ggsave(filename="../plots/mtx_mgx_proportion_microbial_annotated.pdf", 
        plot=mtx_mgx_proportion_microbial_annotated_boxplot)
+
+write_tsv(mtx_mgx_proportion_microbial_annotated_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig1f.txt")
 
 mtx_mgx_proportion_microbial_annotated_boxplot
 

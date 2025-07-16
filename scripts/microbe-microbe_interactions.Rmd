@@ -465,6 +465,9 @@ ggsave(plot=hmm_AM_heatmap,
        height = 5, width =10)
 
 
+write_tsv(hmm_AM_heatmap$data,
+          file="../data/source_data/Chia_SourceData_Fig5a.txt")
+
 hmm_AM_heatmap
 
 
@@ -534,6 +537,10 @@ hmm_AM_species_heatmap <- ggplot(data=MTX_signif_hmm_expr_taxa_filt_AM_lib_count
 ggsave(plot=hmm_AM_species_heatmap,
        filename = "../plots/hmm_AM_species_heatmap.pdf",
        height = 5, width =7)
+
+write_tsv(hmm_AM_species_heatmap$data,
+          file="../data/source_data/Chia_SourceData_Fig5b.txt")
+
 
 hmm_AM_species_heatmap
 
@@ -653,7 +660,11 @@ Comparisons are between those with and without expression of lacticin 481 family
 (B) Same as (A), except showing the RNA counts for the species. 
 
 
-```{r eval=FALSE}
+```{r}
+
+#Load aldex clr results computed from Bracken for metagenomes 
+#each row is a library ID, each column is a species
+aldex_clr_values <- readRDS("../data/aldex_clr_values.RDS")
 
 lacticin481_presence <- hmm_AM_df_heatmap_input %>% 
   dplyr::filter(description_of_target == "lacticin 481 family lantibiotic") %>%
@@ -733,6 +744,9 @@ ggsave(plot=lacticin481_presence_rna_k2_counts_boxplot,
        filename = "../plots/lacticin481_presence_rna_k2_counts_boxplot.pdf",
        height = 5, width =7)
 
+write_tsv(lacticin481_presence_rna_k2_counts_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig8b.txt")
+
 lacticin481_presence_rna_k2_counts_boxplot
 
 lacticin481_presence_rna_k2_counts %>% dplyr::filter(region %in% c("Vf","Tw")) %>% plyr::count("plotting_cat")
@@ -746,6 +760,10 @@ lacticin481_presence_clr_boxplot <- ggplot(lacticin481_presence_clr %>% dplyr::f
 ggsave(plot=lacticin481_presence_clr_boxplot,
        filename = "../plots/lacticin481_presence_clr_boxplot.pdf",
        height = 5, width =7)
+
+
+write_tsv(lacticin481_presence_clr_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig8a.txt")
 
 lacticin481_presence_clr_boxplot
 
@@ -762,9 +780,7 @@ lacticin481_presence_clr %>% dplyr::filter(region %in% c("Vf","Tw")) %>% plyr::c
 
 ```{r}
 
-#Load aldex clr results computed from Bracken for metagenomes 
-#each row is a library ID, each column is a species
-aldex_clr_values <- readRDS("../data/aldex_clr_values.RDS")
+
 
 
 thiopeptide_presence <- hmm_AM_df_heatmap_input %>% 
@@ -841,6 +857,9 @@ ggsave(plot=thiopeptide_presence_C_acnes_clr,
        filename = "../plots/thiopeptide_presence_C_acnes_clr.pdf",
        height = 5, width =7)
 
+write_tsv(thiopeptide_presence_C_acnes_clr$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig8c.txt")
+
 
 thiopeptide_presence_C_acnes_clr
 
@@ -855,6 +874,9 @@ thiopeptide_presence_rna_k2_counts <- ggplot(thiopeptide_presence %>% dplyr::fil
 ggsave(plot=thiopeptide_presence_rna_k2_counts,
        filename = "../plots/thiopeptide_presence_rna_k2_counts.pdf",
        height = 5, width =7)
+
+write_tsv(thiopeptide_presence_rna_k2_counts$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig8d.txt")
 
 thiopeptide_presence_rna_k2_counts
 
@@ -960,6 +982,18 @@ ggsave(plot=thiopeptide_AA_heatmaps,
        filename = "../plots/thiopeptide_AA_heatmaps.pdf",
        height = 8, width =28)
 
+
+#Extract source data for the heatmaps
+
+write_tsv(detected_thiopeptide_pim_melt,
+          file="../data/source_data/Chia_SourceData_FigS9_left.txt")
+
+
+write_tsv(thiopeptide_pairwise_cov_fmt,
+          file="../data/source_data/Chia_SourceData_FigS9_mid_right.txt")
+
+
+thiopeptide_AA_heatmaps
 
 
 ```
@@ -1069,6 +1103,16 @@ ggsave(plot=lactococcin972_AA_heatmaps,
        height = 8, width =28)
 
 
+#Extract source data for the heatmaps
+
+write_tsv(detected_lactococcin972_pim_melt,
+          file="../data/source_data/Chia_SourceData_FigS10_left.txt")
+
+
+write_tsv(lactococcin972_pairwise_cov_fmt,
+          file="../data/source_data/Chia_SourceData_FigS10_mid_right.txt")
+
+
 ```
 
 ## Percentage amino acid identity and coverage statistics from pairwise comparisons of halocins
@@ -1164,6 +1208,14 @@ ggsave(plot=halocin_AA_heatmaps,
        filename = "../plots/halocin_AA_heatmaps.pdf",
        height = 8, width =28)
 
+#Extract source data for the heatmaps
+
+write_tsv(detected_halocin_pim_melt,
+          file="../data/source_data/Chia_SourceData_FigS11_left.txt")
+
+
+write_tsv(halocin_pairwise_cov_fmt,
+          file="../data/source_data/Chia_SourceData_FigS11_mid_right.txt")
 
 ```
 
@@ -1349,6 +1401,7 @@ Scatterplot of adjusted p-values and Spearman Rho coefficients derived from corr
 
 M_res_mtx_vs_C_acnes_mgx_Sc_corr_df <- read_tsv("../data/M_res_mtx_vs_C_acnes_mgx_Sc_corr_df.tsv", show_col_types = FALSE)
 
+write_tsv(M_res_mtx_vs_C_acnes_mgx_Sc_corr_df, file="../data/source_data/Chia_SourceData_Ext_data_Fig10a.txt")
 
 #volcano plot derived from M_res_mtx_vs_C_acnes_mgx_Sc_corr_df
 
@@ -1388,6 +1441,9 @@ ggsave(filename="../plots/M_res_DNF11_2196_vs_C_acnes_mgx_scatter.pdf",
        height = 5, width = 8)
 
 
+write_tsv(M_res_DNF11_2196_vs_C_acnes_mgx_scatter$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig10b.txt")
+
 M_res_DNF11_2196_vs_C_acnes_mgx_scatter
 
 ```
@@ -1405,6 +1461,9 @@ M_res_DNF11_2196_vs_M_res_mgx_scatter <- transcript_vs_clr_scatterplot(vst_mat =
 ggsave(filename="../plots/M_res_DNF11_2196_vs_M_res_mgx_scatter.pdf",
        plot=M_res_DNF11_2196_vs_M_res_mgx_scatter,
        height = 5, width = 8)
+
+write_tsv(M_res_DNF11_2196_vs_M_res_mgx_scatter$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig10c.txt")
 
 M_res_DNF11_2196_vs_M_res_mgx_scatter
 
@@ -1426,6 +1485,9 @@ M_res_abun_vs_C_acnes_abun_scatter <- ggscatter(aldex_clr_values_fmt$Sc_bracken_
 ggsave(filename="../plots/M_res_abun_vs_C_acnes_abun_scatter.pdf",
        plot=M_res_abun_vs_C_acnes_abun_scatter,
        height = 5, width = 8)
+
+write_tsv(M_res_abun_vs_C_acnes_abun_scatter$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig10d.txt")
 
 
 M_res_abun_vs_C_acnes_abun_scatter
@@ -1456,6 +1518,8 @@ ggsave(filename="../plots/C_acnes_mtx_vs_C_gran_mgx_Ch_corr_volcano.pdf",
        plot=C_acnes_mtx_vs_C_gran_mgx_Ch_corr_volcano,
        height = 5, width = 8)
 
+write_tsv(C_acnes_mtx_vs_C_gran_mgx_Ch_corr_volcano$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig10e.txt")
 
 C_acnes_mtx_vs_C_gran_mgx_Ch_corr_volcano
 
@@ -1478,6 +1542,8 @@ ggsave(filename="../plots/C_acnes_AAT83849_vs_C_granulosum_mgx_scatter.pdf",
        height = 5, width = 8)
 
 
+write_tsv(C_acnes_AAT83849_vs_C_granulosum_mgx_scatter$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig10f.txt")
 
 C_acnes_AAT83849_vs_C_granulosum_mgx_scatter
 
@@ -1502,6 +1568,10 @@ C_acnes_AAT83849_vs_C_acnes_mgx_scatter <- transcript_vs_clr_scatterplot(vst_mat
 ggsave(filename="../plots/C_acnes_AAT83849_vs_C_acnes_mgx_scatter.pdf",
        plot=C_acnes_AAT83849_vs_C_acnes_mgx_scatter,
        height = 5, width = 8)
+
+
+write_tsv(C_acnes_AAT83849_vs_C_acnes_mgx_scatter$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig10g.txt")
 
 
 C_acnes_AAT83849_vs_C_acnes_mgx_scatter
@@ -1650,7 +1720,8 @@ ggsave(plot=thiopeptide_presence_ratio_boxplots,
 #count of samples in each category
 thiopeptide_presence_fmt %>% plyr::count(., vars="plotting_cat_fmt")
 
-
+write_tsv(thiopeptide_presence_ratio_boxplot_a$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig9a.txt")
 
 thiopeptide_presence_ratio_boxplots
 
@@ -1756,6 +1827,8 @@ ggsave(plot=AIP_presence_ratio_boxplots,
 #count of samples in each category
 AIP_presence_fmt %>% plyr::count(., vars="plotting_cat_fmt")
 
+write_tsv(AIP_presence_ratio_boxplot_a$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig9b.txt")
 
 AIP_presence_ratio_boxplots
 

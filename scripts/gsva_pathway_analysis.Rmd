@@ -502,9 +502,16 @@ TLR_S_cap_clr_Ch_corr <- ggplot(TLR_S_cap_clr_Ch_main_df, aes(x=Staphylococcus_c
 immune_S_cap_clr_Ch_corr <- ggarrange(STAT3_S_cap_clr_Ch_corr, TLR_S_cap_clr_Ch_corr, ncol = 2 )
 
 
-ggsave(TLR_S_cap_clr_Ch_corr, 
+ggsave(immune_S_cap_clr_Ch_corr, 
        filename = "../plots/immune_S_cap_clr_Ch_corr.pdf",
        height=7, width=10)
+
+#extract source data
+write_tsv(STAT3_S_cap_clr_Ch_main_df,
+          file="../data/source_data/Chia_SourceData_FigS13_left.txt")
+
+write_tsv(TLR_S_cap_clr_Ch_main_df,
+          file="../data/source_data/Chia_SourceData_FigS13_right.txt")
 
 
 immune_S_cap_clr_Ch_corr

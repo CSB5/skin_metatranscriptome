@@ -303,6 +303,20 @@ bacteria_species_transcriptional_activity <- ggarrange(C_acnes_trans_act_boxplot
 ggsave(plot=bacteria_species_transcriptional_activity, filename="../plots/bacteria_species_transcriptional_activity.pdf",
        width = 12, height = 8)
 
+write_tsv(subsetted_taxa_count_df %>% dplyr::filter(!k2_taxon %in% c("Malassezia_restricta",
+                                                                     "Malassezia_globosa")),
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig3_upper.txt")
+
+C_acnes_pairwise_wilcox_result$species <- "C_acnes"
+S_capitis_pairwise_wilcox_result$species <- "S_capitis"
+S_epidermidis_pairwise_wilcox_result$species <- "S_epidermidis"
+
+bacteria_species_trans_act_pairwise_p_values <- do.call("rbind", list(C_acnes_pairwise_wilcox_result,
+                                                                      S_capitis_pairwise_wilcox_result,
+                                                                      S_epidermidis_pairwise_wilcox_result))
+
+write_tsv(bacteria_species_trans_act_pairwise_p_values,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig3_lower.txt")
 
 bacteria_species_transcriptional_activity 
 
@@ -417,6 +431,19 @@ fungal_species_transcriptional_activity <- ggarrange(M_globosa_trans_act_boxplot
 
 ggsave(plot=fungal_species_transcriptional_activity, filename="../plots/fungal_species_transcriptional_activity.pdf",
        width = 12, height = 8)
+
+write_tsv(subsetted_taxa_count_df %>% dplyr::filter(k2_taxon %in% c("Malassezia_restricta",
+                                                                     "Malassezia_globosa")),
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig4_upper.txt")
+
+M_restricta_pairwise_wilcox_result$species <- "M_restricta"
+M_globosa_pairwise_wilcox_result$species <- "M_globosa"
+
+fungi_species_trans_act_pairwise_p_values <- do.call("rbind", list(M_restricta_pairwise_wilcox_result,
+                                                                  M_globosa_pairwise_wilcox_result))
+
+write_tsv(fungi_species_trans_act_pairwise_p_values,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig4_lower.txt")
 
 
 fungal_species_transcriptional_activity 

@@ -325,6 +325,10 @@ combined_Ac_k2_plot <- facet_abundance_plot_fn(chosen_species = Ac_species_to_pl
 
 ggsave(plot=combined_Ac_k2_plot, filename = "../plots/Ac_species_abundance_boxplot.pdf", width=12, height=8)
 
+
+write_tsv(combined_Ac_k2_plot$data, 
+          file="../data/source_data/Chia_SourceData_FigS3.txt")
+
 combined_Ac_k2_plot
 
 

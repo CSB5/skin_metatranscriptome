@@ -482,6 +482,10 @@ ggsave(filename="../plots/M_restricta_Sc_Ch_DE_volcano.pdf",
 
 M_restricta_Sc_Ch_DE_volcano
 
+
+write_tsv(M_restricta_Sc_Ch_DE_volcano$data,
+          file="../data/source_data/Chia_SourceData_Fig3a.txt")
+
 ```
 ## Panel B
 
@@ -504,6 +508,9 @@ ggsave(filename="../plots/M_restricta_Sc_Ch_DE_NES_KEGG.pdf",
 
 
 M_restricta_Sc_Ch_DE_NES_KEGG
+
+write_tsv(M_restricta_Sc_Ch_DE_NES_KEGG$data,
+          file="../data/source_data/Chia_SourceData_Fig3b.txt")
 
 ```
 
@@ -718,6 +725,9 @@ ggsave(plot=microbial_Sc_vs_Ch_DE_tally_barplot,
 
 microbial_Sc_vs_Ch_DE_tally_barplot
 
+
+write_tsv(microbial_Sc_vs_Ch_DE_tally_barplot$data,
+          file="../data/source_data/Chia_SourceData_Fig3c.txt")
 
 ```
 
@@ -1021,7 +1031,10 @@ ggsave(filename="../plots/S_epi_Tw_vs_all_OS_GSEA_slim_NES_barplot.pdf",
 
 S_epi_Tw_vs_all_OS_GSEA_slim_NES_barplot
 
+write_tsv(S_epi_Tw_vs_all_OS_GSEA_slim_NES_barplot$data,
+          file="../data/source_data/Chia_SourceData_FigS7A_bottom.txt")
 
+#
 S_epi_Tw_vs_all_OS_DE_GSEA_GO_MF_df <- S_epi_Tw_vs_all_OS_DE_GSEA_GO_MF@result
 S_epi_Tw_vs_all_OS_DE_GSEA_GO_MF_df$set_annotation <- "GO_MF" 
 
@@ -1167,6 +1180,11 @@ ggsave(filename="../plots/S_epi_Tw_vs_all_log_phase_GSEA_slim_NES_barplot.pdf",
 
 
 S_epi_Tw_vs_all_log_phase_GSEA_slim_NES_barplot
+
+
+write_tsv(S_epi_Tw_vs_all_log_phase_GSEA_slim_NES_barplot$data,
+          file="../data/source_data/Chia_SourceData_FigS7A_top.txt")
+
 
 ```
 ## Comparison 4: Seb vs OS in vitro
@@ -1532,6 +1550,11 @@ ggsave(filename="../plots/invivo_invitro_PCA_batch_corrected.pdf", plot=invivo_i
 
 invivo_invitro_PCA_batch_corrected
 
+
+write_tsv(invivo_invitro_PCA_batch_corrected$data,
+          file="../data/source_data/Chia_SourceData_Fig3e_left.txt")
+
+
 ```
 
 
@@ -1566,6 +1589,9 @@ invivo_invitro_PCA_batch_corrected_zoomed
 ggsave(filename="../plots/invivo_invitro_PCA_batch_corrected_zoomed.pdf", plot=invivo_invitro_PCA_batch_corrected_zoomed)
 
 invivo_invitro_PCA_batch_corrected_zoomed
+
+write_tsv(invivo_invitro_PCA_batch_corrected_zoomed$data,
+          file="../data/source_data/Chia_SourceData_FigS5B.txt")
 
 ```
 
@@ -1623,6 +1649,9 @@ ggsave(plot=S_epi_DE_tally_barplot,
 
 
 S_epi_DE_tally_barplot 
+
+write_tsv(S_epi_DE_tally_barplot$data,
+          file="../data/source_data/Chia_SourceData_Fig3e_right.txt")
 ```
 
 # Supplementary figure NES plots
@@ -1665,6 +1694,9 @@ ggsave(plot=S_epi_seb_vs_in_vitro_NESplot, filename = "../plots/S_epi_Seb_vs_inv
 
 S_epi_seb_vs_in_vitro_NESplot
 
+write_tsv(S_epi_seb_vs_in_vitro_NESplot$data,
+          file="../data/source_data/Chia_SourceData_FigS6.txt")
+
 ```
 
 
@@ -1706,6 +1738,10 @@ Tw_vs_all_log_phase_l2fc_metal_ion_clust_barplot <- ggplot(Tw_vs_all_log_phase_l
 ggsave(plot=Tw_vs_all_log_phase_l2fc_metal_ion_clust_barplot, 
        filename = "../plots/Tw_vs_all_log_phase_l2fc_metal_ion_clust_barplot.pdf")
 
+write_tsv(Tw_vs_all_log_phase_l2fc_metal_ion_clust_barplot$data,
+          file="../data/source_data/Chia_SourceData_FigS7B_top.txt")
+
+
 Tw_vs_all_log_phase_l2fc_metal_ion_clust_barplot
 
 
@@ -1731,6 +1767,9 @@ ggsave(plot=Tw_vs_all_OS_l2fc_Cu_ion_binding_barplot,
 
 
 Tw_vs_all_OS_l2fc_Cu_ion_binding_barplot
+
+write_tsv(Tw_vs_all_OS_l2fc_Cu_ion_binding_barplot$data,
+          file="../data/source_data/Chia_SourceData_FigS7B_bottom.txt")
 
 ```
 
@@ -1766,7 +1805,8 @@ ggsave(filename="../plots/invivo_invitro_in_house_PCA.pdf", plot=invivo_invitro_
 invivo_invitro_in_house_PCA
 
 
-
+write_tsv(invivo_invitro_in_house_PCA$data,
+          file="../data/source_data/Chia_SourceData_FigS5A.txt")
 
 
 ```

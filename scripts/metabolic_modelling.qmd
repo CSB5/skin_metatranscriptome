@@ -11,7 +11,16 @@ knitr::opts_chunk$set(echo = TRUE)
 pacman::p_load(tidyverse, janitor, magrittr, reticulate, reshape2)
 pacman::p_load(vegan, ggpattern)
 
-py_install(c("cobra==0.29.0", "riptide", "pandas==2.1.3", "symengine==0.11.0", "scipy", "session_info"))
+system(paste(reticulate::conda_binary(), "config --add channels conda-forge"))
+#reticulate::conda_create("gsmm", packages = "python=3.12")
+reticulate::use_condaenv("gsmm", required = TRUE)
+#reticulate::conda_install("gsmm", packages = c("pandas=2.1.3", "cobra=0.29.0"), channel = #"conda-forge")
+
+#py_install("riptide", pip=TRUE)
+#py_install("session_info", pip=TRUE)
+#py_install("symengine==0.11.0", pip=TRUE)
+#py_install("scipy", pip=TRUE)
+
 sessionInfo()
 ```
 
@@ -154,6 +163,7 @@ print(model.summary())
 ### In vitro conditions
 
 ```{python ripitideinvitro}
+
 logphase = riptide.read_transcription_file(os.path.join('..','data','RNA-Seq_data','staph_counts','invitro_mtx_mm_TPM_logphase_gmean_TPM.tsv'), header=True, sep='\t', norm=False)
 riptide_log = riptide.contextualize(model=model, transcriptome=logphase)
 
@@ -271,14 +281,14 @@ MDS_plot <-
 print(MDS_plot)
 
 ggsave(
-  file.path('..','plots', 'SuppFig14A.svg'),
+  file.path('..','plots', 'ExtFig7A.svg'),
   plot = MDS_plot,
   device = "svg",
   width = 8,
   height = 5
 )
 ggsave(
-  file.path('..','plots', 'SuppFig14A.pdf'),
+  file.path('..','plots', 'ExtFig7A.pdf'),
   plot = MDS_plot,
   device = "pdf",
   width = 8,
@@ -506,14 +516,14 @@ needed_resp$pattern_condition <-
 
 resp <- plot_image(needed_resp)
 ggsave(
-  file.path('..','plots', 'SuppFig14B.svg'),
+  file.path('..','plots', 'ExtFig7B.svg'),
   plot = resp,
   device = "svg",
   width = 8,
   height = 5
 )
 ggsave(
-  file.path('..','plots', 'SuppFig14B.pdf'),
+  file.path('..','plots', 'ExtFig7B.pdf'),
   plot = resp,
   device = "pdf",
   width = 8,
@@ -543,14 +553,14 @@ needed_aminobut$pattern_condition <-
   ifelse(needed_aminobut$conditions == "in-vitro", "Striped", "Solid")
 abut <- plot_image(needed_aminobut)
 ggsave(
-  file.path('..','plots', 'SuppFig14C.svg'),
+  file.path('..','plots', 'ExtFig7C.svg'),
   plot = abut,
   device = "svg",
   width = 8,
   height = 5
 )
 ggsave(
-  file.path('..','plots', 'SuppFig14C.pdf'),
+  file.path('..','plots', 'ExtFig7C.pdf'),
   plot = abut,
   device = "pdf",
   width = 8,
@@ -724,14 +734,14 @@ set.seed(100)
 adonis2(flux_bray_dist_cacnes ~ md_adonis_cacnes$group)
 
 ggsave(
-  file.path('..','plots', 'SuppFig15.svg'),
+  file.path('..','plots', 'SuppFig8.svg'),
   plot = MDS_plot_cacnes,
   device = "svg",
   width = 8,
   height = 5
 )
 ggsave(
-  file.path('..','plots', 'SuppFig15.pdf'),
+  file.path('..','plots', 'SuppFig8.pdf'),
   plot = MDS_plot_cacnes,
   device = "pdf",
   width = 8,

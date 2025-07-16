@@ -932,6 +932,15 @@ ggsave(filename="../plots/Supp_between_site_GSEA_NES_plots.pdf",
        plot=Supp_between_site_GSEA_NES_plots,
        height = 8, width = 18)
 
+
+Ch_vs_Vf_all_GO_GSEA_NES_condensed_df$comparison <- "Ch_vs_Vf"
+Tw_vs_Vf_all_GO_GSEA_NES_condensed_df$comparison <- "Tw_vs_Vf"
+
+GO_GSEA_NES_condensed_df <- do.call("rbind", list(Ch_vs_Vf_all_GO_GSEA_NES_condensed_df,
+                                                  Tw_vs_Vf_all_GO_GSEA_NES_condensed_df))
+
+write_tsv(GO_GSEA_NES_condensed_df, file="../data/source_data/Chia_SourceData_Ext_data_Fig5.txt")
+
 Supp_between_site_GSEA_NES_plots
 
 ```
@@ -1014,6 +1023,8 @@ ggsave(filename="../plots/OG_Ch_vs_Vf_DE_volcano.pdf",
        plot=OG_Ch_vs_Vf_DE_volcano,
        height = 8, width = 10)
 
+write_tsv(OG_Ch_vs_Vf_DE_volcano$data,
+          file="../data/source_data/Chia_SourceData_FigS4A.txt")
 
 OG_Ch_vs_Vf_DE_volcano
 
@@ -1086,6 +1097,9 @@ OG_Tw_vs_Vf_DE_volcano <- EnhancedVolcano(Tw_vs_Vf_for_volcano,
 ggsave(filename="../plots/OG_Tw_vs_Vf_DE_volcano.pdf",
        plot=OG_Tw_vs_Vf_DE_volcano,
        height = 8, width = 10)
+
+write_tsv(OG_Tw_vs_Vf_DE_volcano$data,
+          file="../data/source_data/Chia_SourceData_FigS4B.txt")
 
 OG_Tw_vs_Vf_DE_volcano
 

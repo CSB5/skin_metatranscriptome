@@ -182,6 +182,10 @@ ggsave(main_cohort_hg38_read_pairs_boxplot,
        height=7, width=10)
 
 
+write_tsv(main_cohort_hg38_read_pairs_boxplot$data,
+          file="../data/source_data/Chia_SourceData_FigS12A.txt")
+
+
 main_cohort_hg38_read_pairs_boxplot
 
 #median human read pairs, this study
@@ -295,6 +299,11 @@ all_studies_hg38_prop_boxplot <- ggplot(all_studies_hg38_QC_long,
 
 
 ggsave(all_studies_hg38_prop_boxplot, filename="../plots/all_studies_hg38_prop_boxplot.pdf", height=7, width=12)
+
+
+write_tsv(all_studies_hg38_prop_boxplot$data,
+          file="../data/source_data/Chia_SourceData_FigS12B.txt")
+
 
 all_studies_hg38_prop_boxplot
 

@@ -107,6 +107,8 @@ core_prevalent_combined_taxa_TPM_scatter <- ggplot(core_prevalent_combined_taxa_
 ggsave(plot = core_prevalent_combined_taxa_TPM_scatter, 
        filename = "../plots/core_common_taxa_RNA_v_DNA.pdf", width = 10, height = 7)
 
+write_tsv(core_prevalent_combined_taxa_TPM_scatter$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig2.txt")
 
 core_prevalent_combined_taxa_TPM_scatter
 

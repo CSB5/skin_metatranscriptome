@@ -20,6 +20,7 @@ library(gtools)
 #functions
 source("custom_functions.R")
 
+
 ```
 
 Load metadata and supporting information
@@ -159,6 +160,7 @@ ribo_deplete_versus_non_deplete %>% dplyr::filter(category=="with microbial rRNA
 ribo_deplete_versus_non_deplete %>% dplyr::filter(category=="with microbial rRNA depletion") %>% 
   pull(percentage_non_rRNA) %>% median(.)
 
+write_tsv(ribo_deplete_versus_non_deplete, file="../data/source_data/Chia_SourceData_Fig1a.txt")
 
 ```
 
@@ -371,15 +373,24 @@ BC_plot_comparisons <- list( c("technical_replicates", "within_individuals"),
 
 RNA_kraken_BC_to_plot$sorensen_similarity <- 1 - RNA_kraken_BC_to_plot$value
 
+#to plot only p adjusted comparisons: https://rpkgs.datanovia.com/ggpubr/reference/geom_pwc.html
+
 
 RNA_kraken_sorensen_boxplot <- ggplot(RNA_kraken_BC_to_plot, aes(x=comparison_type, y=sorensen_similarity)) + geom_boxplot() + 
-  theme_classic() + ylab("Sorensen Similarity Index") + stat_compare_means(method = "wilcox.test",
-                                                                      comparisons=BC_plot_comparisons)
+  theme_classic() + ylab("Sorensen Similarity Index") + 
+  geom_pwc(method=wilcox_test, p.adjust.method = "fdr", label="p.adj",
+           ref.group="within_individuals")
+
+
 
 ggsave(plot = RNA_kraken_sorensen_boxplot, filename="../plots/RNA_kraken_sorensen_boxplot.pdf", 
        width = 5, height = 5)
 
 RNA_kraken_sorensen_boxplot
+
+
+write_tsv(RNA_kraken_BC_to_plot, file="../data/source_data/Chia_SourceData_Fig1b.txt")
+
 ```
 
 
@@ -927,8 +938,9 @@ pearson_plot_comparisons <- list( c("technical_replicates", "within_individuals"
                              c("within_individuals", "between_individuals"))
 
 RNA_OG_TPM_pearson_boxplot <- ggplot(RNA_OG_TPM_pearson_to_plot, aes(x=comparison_type, y=value)) + geom_boxplot() + 
-  theme_classic() + ylab("Pearson correlation") + stat_compare_means(method = "wilcox.test",
-                                                                      comparisons=pearson_plot_comparisons) +
+  theme_classic() + ylab("Pearson correlation") + 
+  geom_pwc(method=wilcox_test, p.adjust.method = "fdr", label="p.adj",
+           ref.group="within_individuals") +
   scale_y_continuous(breaks=c(0,0.25,0.50,0.75,1))
 
 ggsave(plot = RNA_OG_TPM_pearson_boxplot, filename="../plots/RNA_OG_pearson_boxplot.pdf", 
@@ -937,7 +949,7 @@ ggsave(plot = RNA_OG_TPM_pearson_boxplot, filename="../plots/RNA_OG_pearson_boxp
 
 RNA_OG_TPM_pearson_boxplot
 
-
+write_tsv(RNA_OG_TPM_pearson_to_plot, file="../data/source_data/Chia_SourceData_Fig1c.txt")
 
 ```
 
@@ -980,6 +992,9 @@ ggsave(plot=mtx_read_count_stats, filename = "../plots/mtx_read_count_stats.pdf"
 
 mtx_read_count_stats
 
+
+write_tsv(mtx_stats_for_plot, file="../data/source_data/Chia_SourceData_Fig1d.txt")
+
 ```
 ## Panel E
 
@@ -997,6 +1012,11 @@ full_cohort_mtx_rRNA_stats <- ggplot(mtx_stats_chosen %>% mutate(region= fct_rel
 ggsave(plot=full_cohort_mtx_rRNA_stats, filename = "../plots/full_cohort_mtx_rRNA_stats.pdf")
 
 full_cohort_mtx_rRNA_stats
+
+
+  
+write_tsv(mtx_stats_chosen %>% dplyr::select(region, rRNA_percent) %>% dplyr::mutate(percentage_non_rRNA=100-rRNA_percent), 
+          file="../data/source_data/Chia_SourceData_Fig1e.txt")
 
 ```
 ## Panel F
@@ -1076,6 +1096,8 @@ picard_pangenome_cov_spline_with_metrics <- merge(picard_pangenome_cov_spline,
                                                   picard_pangenome_metrics %>% dplyr::select(LIBID,sample_bin))
 
 
+write_tsv(picard_pangenome_cov_spline_with_metrics, 
+          file="../data/source_data/Chia_SourceData_Fig1f.txt")
 
 ```
 
@@ -1223,6 +1245,8 @@ picard_fungal_cov_spline <- merge(picard_fungal_cov_spline,metadata %>% dplyr::s
 
 picard_fungal_cov_spline$region <- ifelse(is.na(picard_fungal_cov_spline$region),"Wu_et_al_2015",picard_fungal_cov_spline$region)
 
+write_tsv(picard_fungal_cov_spline %>% dplyr::filter(LIBID %in% picard_fungal_chosen_IDs),
+          file="../data/source_data/Chia_SourceData_Fig1g.txt")
 
 ```
 
@@ -1351,6 +1375,9 @@ ggsave(picard_region_fraction_M_glo_plot,
        filename = "../plots/genomic_region_RNA_mapping_M_globosa_plot.pdf", width =7, height=5 )
 
 picard_region_fraction_M_glo_plot
+
+write_tsv(picard_region_fraction_M_glo_long_df,
+          file="../data/source_data/Chia_SourceData_Fig1h.txt")
 
 ```
 
@@ -1551,6 +1578,8 @@ median(MC_activity_pearson_df_filt$value) #0.998
 
 
 ```
+#Extended Data Fig 1A
+
 Three biological replicates per mock community.
 
 Boxplot of Sorensen Similarity Indices (1 – Bray Curtis dissimilarity) computed from species level relative abundances for the cultured mock communities. 
@@ -1584,6 +1613,8 @@ MC_metrics_boxplot <- ggplot(MC_combined_metrics,
 
 ggsave(plot=MC_metrics_boxplot, filename="../plots/MC_metrics_boxplot.pdf")
 
+write_tsv(MC_metrics_boxplot$data,
+          file="../data/source_data/Chia_SourceData_Ext_data_Fig1a.txt")
 
 MC_metrics_boxplot
 

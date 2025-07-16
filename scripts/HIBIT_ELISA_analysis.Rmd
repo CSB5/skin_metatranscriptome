@@ -130,6 +130,9 @@ IL1B_HIBIT_plot <- ggplot(IL1B_HIBIT_grouping_avg_to_plot , aes(x=grouping, y=av
 
 ggsave(plot=IL1B_HIBIT_plot, filename="../plots/IL1B_HIBIT_plot.pdf", height =7, width = 5)
 
+write_tsv(IL1B_HIBIT_plot$data,
+          file="../data/source_data/Chia_SourceData_Fig5d.txt")
+
 IL1B_HIBIT_plot
 
 ```
@@ -190,6 +193,10 @@ IL1B_ELISA_plot <- ggplot(IL1B_ELISA_grouping_avg %>% dplyr::filter(!grouping %i
                                                       label ="Kruskal-Wallis chi-squared = 33.864, df = 5, p-value = 2.534e-06")
 
 ggsave(plot=IL1B_ELISA_plot, filename="../plots/IL1B_ELISA_plot.pdf", height =7, width = 5)
+
+
+write_tsv(IL1B_ELISA_plot$data,
+          file="../data/source_data/Chia_SourceData_Fig5e.txt")
 
 IL1B_ELISA_plot
 ```
